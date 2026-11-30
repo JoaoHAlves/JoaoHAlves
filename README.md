@@ -1,36 +1,53 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=6C88C4&height=120&section=header"/>
 
-<div align="center">  
+<div align="center">
 
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=JoaoHAlves&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="Joao Henrique Alves github stats" /> 
+# João Henrique Alves
 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoHAlves&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117" />
+**Systems Analyst | Software Developer**
+
+Computer Science Graduate · Brazil
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-henrique-alves-594a813b/)
+
 </div>
 
-<div align="center">   
-<a href="https://www.instagram.com/joaoha_/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"</a>
-<a href="https://www.linkedin.com/in/jo%C3%A3o-henrique-alves-594a813b/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"</a>
-</div>
+---
 
-### Main skills:
-![GitHub](https://img.shields.io/badge/-GitHub-0D1117?style=for-the-badge&logo=github&labelColor=0D1117)&nbsp;
-![Python](https://img.shields.io/badge/-python-0D1117?style=for-the-badge&logo=python&logoColor=1572B6&labelColor=0D1117)&nbsp;
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
+### About me
 
-### Tools: 
-  ![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC&labelColor=0D1117)&nbsp;
-  
-### Studying in this moment:
-![Python](https://img.shields.io/badge/-python-0D1117?style=for-the-badge&logo=python&logoColor=1572B6&labelColor=0D1117)&nbsp;
+Systems Analyst at **Tambasa Atacadistas**, working with enterprise systems and web application development.
 
+Interested in software architecture, system integrations and building maintainable solutions.
 
- 
+### Tech Stack
 
- <div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{JoaoHAlves}/count.svg" /></p> 
-<br></div>
+**Enterprise Systems**
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=6C88C4&height=120&section=footer"/>
-  
-  
+![Progress 4GL](https://img.shields.io/badge/Progress_4GL%20%2F%20ABL-0D1117?style=for-the-badge)
+![OpenEdge](https://img.shields.io/badge/OpenEdge-0D1117?style=for-the-badge)
+
+**Web Development**
+
+![PHP](https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=8993BE)
+![Laravel](https://img.shields.io/badge/Laravel-0D1117?style=for-the-badge&logo=laravel&logoColor=FF2D20)
+![Vue.js](https://img.shields.io/badge/Vue.js-0D1117?style=for-the-badge&logo=vuedotjs&logoColor=42B883)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
+
+**Tools & Technologies**
+
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37)
+![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge)
+
+---
+
+### Professional Interests
+
+- Software Architecture
+- Enterprise Systems
+- Backend Development & API Integrations
+- Clean Code & Design Patterns
